@@ -1,0 +1,5 @@
+
+If you get a file from a dos computer, you will have CR - carriage returns that do not translate. 
+
+$dos2unix file
+-> it is converted, carriage returns replaced with newlines
